@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hi, I'm Debojit Das
 
-<!--
-**debojitdas-cse/debojitdas-cse** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+B.Tech Computer Science & Engineering student from West Bengal, India.
 
-Here are some ideas to get you started:
+## What I build
+- **Autonomous AI YouTube Content Factory** — an end-to-end local pipeline (research, script, AI visuals & voice, FFmpeg editing, captions, packaging) that powers multiple YouTube channels I operate
+- **Prantik Association Website** — organisational web platform (React.js, Firebase)
+- **Study Pilot** — AI study assistant (Next.js, TypeScript, Ollama, Qdrant)
+- **IoT systems** — Windy smart weather (ESP32-C6), Gas-Protekt leakage detector, Smart Parking
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Tech I work with
+Python · JavaScript · TypeScript · React.js · Next.js · HTML/CSS · Firebase · FFmpeg · Git/GitHub · ESP32 · Software Testing & SDLC basics
+
+## Currently
+- Strengthening software-testing foundations and deeper Python
+- Open to internships and collaborations — reach me at deb87311@gmail.com
